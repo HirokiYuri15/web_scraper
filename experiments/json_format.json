@@ -1,0 +1,33 @@
+[
+    {
+        "Product_id": "prod-123",
+        "Product_classes": [
+            "product",
+            "featured",
+            "new",
+            "on_sale"
+        ],
+        "Product_title": "Gaming Laptop",
+        "Product_price": "299",
+        "Product_link": "https://store.com/laptop"
+    },
+    {
+        "Product_id": "prod-456",
+        "Product_classes": [
+            "product"
+        ],
+        "Product_title": "Wireless Mouse",
+        "Product_price": "89",
+        "Product_link": "https://store.com/mouse"
+    },
+    {
+        "Product_id": "prod-789",
+        "Product_classes": [
+            "product",
+            "clearance"
+        ],
+        "Product_title": "USB Cable",
+        "Product_price": "N/A",
+        "Product_link": "N/A"
+    }
+]
